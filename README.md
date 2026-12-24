@@ -20,9 +20,7 @@
 
 ### 🛠️ Skills & Technologies
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,python,django,cs,cpp,php,mysql,git,github,vscode](https://skillicons.dev/icons?i=html,css,python,django,cs,cpp,php,mysql,git,github,vscode)" />
-\</p>
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=html,css,python,django,cs,cpp,php,mysql,git,github,vscode](https://skillicons.dev/icons?i=html,css,python,django,cs,cpp,php,mysql,git,github,vscode)" /> \</p>
 
 ---
 
