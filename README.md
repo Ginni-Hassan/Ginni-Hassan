@@ -3,7 +3,7 @@
 
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:00D9FF,50:7657FF,100:EC4899&section=header"/>
 
-  <h1>SAFAGINI HASSAN</h1>
+  <h1>Hi, I'm Safagini Hassan 👋</h1>
 
   <h3>ICT Student | Aspiring DataScientist</h3>
 
@@ -62,14 +62,12 @@ I'm an ICT student passionate about technology, software development, and buildi
 
 ---
 
-## 🎯 Current Focus
+## 📌 Current Focus
 
 - Backend Development
-- REST API Development
-- Database Management
-- Building Scalable Web Applications
-- Improving Problem-Solving Skills
-
+- Building Web Applications
+- Improving Programming Skills
+- Developing Real-World Projects
 ---
 
 ## 🚀 Projects & Learning
