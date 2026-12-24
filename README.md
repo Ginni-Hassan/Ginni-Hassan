@@ -1,59 +1,113 @@
-&#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090A1A,50:5936A5,100:00C9D8&height=220&section=header&text=SAFAGINI%20HASSAN&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=ICT%20STUDENT%20%7C%20ASPIRING%20DEVELOPER&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090A1A,50:5936A5,100:00C9D8\&height=220\&section=header\&text=SAFAGINI%20HASSAN\&fontSize=42\&fontColor=ffffff\&fontAlignY=38\&desc=ICT%20STUDENT%20%7C%20ASPIRING%20DEVELOPER\&descAlignY=58\&animation=fadeIn)" width="100%"/>
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;ICT+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Learning+%7C+Growing+%7C+Building+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;ICT+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Learning+%7C+Growing+%7C+Building+%F0%9F%9A%80)" alt="Typing SVG"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:00D9FF,50:7657FF,100:EC4899&section=header"/>
 
-\</div>
+  <h1>SAFAGINI HASSAN</h1>
+
+  <h3>ICT Student | Aspiring DataScientist</h3>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Passionate+About+Technology;Learning+%7C+Growing+%7C+Creating;Future+Backend+Developer" alt="Typing Animation"/>
+
+  <br/>
+
+  <a href="https://github.com/Ginni-Hassan">
+    <img src="https://img.shields.io/badge/GitHub-Ginni--Hassan-151B2B?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/safa-gini-561290331/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+</div>
 
 ---
 
-### 🌱 About Me
+## 👩‍💻 About Me
 
-- 🎓 Information & Communication Technology Student.
+I'm an ICT student passionate about technology, software development, and building practical digital solutions.
+
+- 🎓 Information and Communication Technology (ICT) Student.
 - 💻 Interested in Web and Software Development.
-- 🌱 Learning new programming skills.
-- 🚀 Building practical projects and improving my knowledge.
-- 🎯 Passionate about technology and continuous learning.
+- 🚀 Currently focusing on Backend Development.
+- 🌱 Continuously learning and improving my programming skills.
+- 🎯 Interested in creating useful real-world projects.
 
 ---
 
-### 🛠️ Skills & Technologies
+## 🛠️ Technical Skills
 
-\<p align="center"> \<img src="[https://skillicons.dev/icons?i=html,css,python,django,cs,cpp,php,mysql,git,github,vscode](https://skillicons.dev/icons?i=html,css,python,django,cs,cpp,php,mysql,git,github,vscode)" /> \</p>
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,cs,php" />
+</p>
+
+**Frameworks & Libraries**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=django,react,nodejs,express" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+</p>
+
+**Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+</p>
 
 ---
 
-### 📊 GitHub Statistics
+## 🎯 Current Focus
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Ginni-Hassan&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ginni-Hassan\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ginni-Hassan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ginni-Hassan\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=Ginni-Hassan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ginni-Hassan\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+- Backend Development
+- REST API Development
+- Database Management
+- Building Scalable Web Applications
+- Improving Problem-Solving Skills
 
 ---
 
-### 📫 Connect With Me
+## 🚀 Projects & Learning
 
-\<p align="center"> \<a href="[https://github.com/Ginni-Hassan](https://github.com/Ginni-Hassan)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/safa-gini-561290331/](https://www.linkedin.com/in/safa-gini-561290331/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:ginnihassan334\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \</p>
+I enjoy turning ideas into practical projects and exploring technologies that solve real-world problems.
+
+My current learning journey focuses on backend technologies, APIs, databases, and modern web development.
 
 ---
 
-\<div align="center">
+## 🌐 Let's Connect
 
-### 💭 Daily Motivation
+<div align="center">
 
-*"Learning, Growing, and Building Every Day."* ✨
+  <a href="mailto:ginnihassan334@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 
-**Midnight thoughts = Project goals.** 🎯
+  <a href="https://www.linkedin.com/in/safa-gini-561290331/">
+    <img src="https://img.shields.io/badge/LinkedIn-My_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C9D8,50:5936A5,100:090A1A&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00C9D8,50:5936A5,100:090A1A\&height=130\&section=footer)" width="100%"/>
+  <a href="https://github.com/Ginni-Hassan">
+    <img src="https://img.shields.io/badge/GitHub-My_Projects-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 
-\</div>
+</div>
+
+---
+
+<div align="center">
+
+  ### ✨ Personal Motto
+
+  *"Midnight thoughts = Project goals 🎯"*
+
+  <br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:00D9FF,50:7657FF,100:EC4899&section=footer&reversal=true" width="100%"/>
+
+</div>
